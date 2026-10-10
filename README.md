@@ -67,7 +67,7 @@ If you use this service, please set relevant HTTP headers (e.g. `User-Agent` or 
 and provide a link to this project.
 
 ## License
-Everything in this repository is licensed under as specified in the `LICENSE` file.
+Everything in this repository is licensed as specified in the `LICENSE` file.
 
 **Note:** Other licenses may apply to artifacts that are downloaded or created in the build process.
 
