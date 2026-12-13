@@ -1,8 +1,9 @@
-FROM ubuntu:noble AS builder
+FROM ubuntu:resolute AS builder
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
 curl \
 dos2unix \
+gcc \
 jq \
 make \
 patch \
