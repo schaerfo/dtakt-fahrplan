@@ -1,4 +1,4 @@
-# Copyright 2025 Christian Schärf
+# Copyright 2026 Christian Schärf
 # SPDX-License-Identifier: MIT
 
 import pandas as pd
@@ -9,6 +9,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 GTFS_FILES = [
     "agency.txt",
     "calendar.txt",
+    "feed_info.txt",
     "routes.txt",
     "stop_times.txt",
     "stops.txt",

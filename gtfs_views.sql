@@ -1,7 +1,17 @@
--- Copyright 2025 Christian Schärf
+-- Copyright 2026 Christian Schärf
 -- SPDX-License-Identifier: MIT
 
 BEGIN TRANSACTION;
+
+CREATE VIEW "gtfs_feed_info" AS
+  select
+    'Deutschlandtakt' as feed_publisher_name,
+    'https://www.deutschlandtakt.de' as feed_publisher_url,
+    'deu' as feed_lang,
+    20241215 as feed_start_date,
+    20251213 as feed_end_date
+;
+
 CREATE VIEW "gtfs_agency" AS
   select
     1 as agency_id,
